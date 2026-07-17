@@ -27,6 +27,8 @@ git push -u origin main
 	git config --global user.name "subinjantasing"
 ]
 
+
+>>>> git@github.com:subinjantasing/speaker_web.git
 >>>> git@github.com:subinjantasing/speaker_web.git
 //for www speaker_web
 echo "# speaker_web" >> README.md
@@ -36,7 +38,6 @@ git commit -m "first commit"
 git branch -M main
 git remote add origin git@github.com:subinjantasing/speaker_web.git
 git push -u origin main
-
 git remote add origin git@github.com:subinjantasing/speaker_web.git
 git branch -M main
 git push -u origin main
