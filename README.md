@@ -104,3 +104,4 @@ Returns `{"loggedIn": true/false}` — useful for a front-end route guard.
   the same Laragon vhost. Add headers in `config.php` if you split the
   front-end onto another origin.
 "# speaker_web" 
+"# speaker_web" 
